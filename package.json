@@ -1,0 +1,33 @@
+{
+  "name": "dataquery-agent",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev:web": "vite --host 127.0.0.1 --port 5173",
+    "dev:api": ".venv\\Scripts\\python.exe -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000 --reload",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test:api": ".venv\\Scripts\\python.exe -m pytest -q backend/tests",
+    "smoke:ui": "node scripts/ui-smoke.mjs",
+    "perf:api": "node scripts/perf-smoke.mjs",
+    "test": "npm run test:api && npm run build"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.11",
+    "lucide-react": "^0.555.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.10.1",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "playwright": "^1.65.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.6"
+  }
+}

@@ -1,0 +1,15 @@
+.venv/
+.data/
+.data-*/
+.artifacts/
+node_modules/
+dist/
+coverage/
+*.log
+.pytest_cache/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
